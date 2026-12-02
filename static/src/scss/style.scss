@@ -28,7 +28,10 @@ body.nahan-body {
 // Scales up Lao text to match Latin optical x-height and presence
 :lang(lo),
 html[lang*="lo"],
+html[lang*="lo"] body,
+html[lang*="lo"] .nahan-body,
 .nahan-lang-lo {
+    --bs-body-font-family: #{$nahan-font-lao};
     font-family: $nahan-font-lao;
 }
 

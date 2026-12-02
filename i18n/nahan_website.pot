@@ -6,103 +6,523 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-08 12:40+0000\n"
-"PO-Revision-Date: 2026-09-08 12:40+0000\n"
+"POT-Creation-Date: 2026-12-02 08:37+0000\n"
+"PO-Revision-Date: 2026-12-02 08:37+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
 #. module: nahan_website
-#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__projects_completed
-msgid "Projects Completed"
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"\"As a growing startup, we needed a cost-effective ERP that could handle multi-currency accounting\n"
+"                                        and online orders. Nahan delivered our Odoo 18 setup on schedule and within budget.\""
 msgstr ""
 
 #. module: nahan_website
-#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__happy_clients
-msgid "Happy Clients"
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"\"As a growing startup, we needed a cost-effective ERP that could handle multi-currency accounting \n"
+"                                        and online orders. Nahan delivered our Odoo 18 setup on schedule and within budget.\""
 msgstr ""
 
 #. module: nahan_website
-#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__odoo_modules
-msgid "Odoo Modules"
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"\"Nahan implemented Odoo 18 for our retail chain with 6 branches across Vientiane. \n"
+"                                        The TaxRIS e-invoice integration alone saved our accounting team over 15 hours every week.\""
 msgstr ""
 
 #. module: nahan_website
-#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__support_hours
-msgid "Support Availability"
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"\"Their Lao developers truly understand our business environment. Having local support \n"
+"                                        who can train our warehouse staff in Lao made all the difference during rollout.\""
 msgstr ""
 
 #. module: nahan_website
-#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__name
-msgid "Configuration Name"
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "&amp;copy; 2026"
 msgstr ""
 
 #. module: nahan_website
-#: model:ir.ui.menu,name:nahan_website.menu_nahan_website_stats
-msgid "Nahan Statistics"
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__employee_count__1-10
+msgid "1 - 10 Employees"
 msgstr ""
 
 #. module: nahan_website
-#: model:ir.actions.act_window,name:nahan_website.action_nahan_website_stats
-msgid "Website Statistics"
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__employee_count__11-50
+msgid "11 - 50 Employees"
 msgstr ""
 
 #. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__employee_count__200+
+msgid "200+ Employees"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__employee_count__51-200
+msgid "51 - 200 Employees"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<code class=\"text-primary font-monospace\">// TaxRIS API Sync Payload "
+"Sample</code>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<i class=\"fa fa-calendar-check-o me-2\"/>Schedule Demo"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<i class=\"fa fa-check text-success me-2\"/>Automated generation of official"
+" TaxRIS QR code on POS receipts"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<i class=\"fa fa-check text-success me-2\"/>Direct export for monthly and "
+"quarterly Lao tax declarations"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<i class=\"fa fa-check text-success me-2\"/>Integrated Lao QR code payment "
+"on customer-facing screens"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<i class=\"fa fa-check text-success me-2\"/>Multi-currency VAT calculation "
+"compliant with Lao tax brackets"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<i class=\"fa fa-check text-success me-2\"/>Real-time invoice "
+"synchronization with TaxRIS API endpoints"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<i class=\"fa fa-check text-success me-2\"/>Real-time stock deduction and "
+"low-stock alerts"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<i class=\"fa fa-check text-success me-2\"/>Works offline during internet "
+"drops; automatically syncs when reconnected"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<i class=\"fa fa-check-circle me-2\"/>Request Free Consultation"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid ""
+"<i class=\"fa fa-clock-o text-info me-2\"/>\n"
+"                                        <span>Mon - Fri: 8:30 AM - 5:30 PM (ICT)</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"<i class=\"fa fa-cubes text-info\" style=\"font-size: 3rem;\"/>\n"
+"                                        <span class=\"badge bg-info mt-3 d-inline-block\">ERP Roadmap</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<i class=\"fa fa-envelope-o me-2\"/>Contact Us Today"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid ""
+"<i class=\"fa fa-file-text-o text-info me-2\"/>\n"
+"                                        <span>Tax ID: </span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"<i class=\"fa fa-file-text-o text-primary\" style=\"font-size: 3rem;\"/>\n"
+"                                        <span class=\"badge bg-success mt-3 d-inline-block\">TaxRIS Guide</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid ""
+"<i class=\"fa fa-id-card-o text-info me-2\"/>\n"
+"                                        <span>Company ID: </span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"<i class=\"fa fa-money text-success\" style=\"font-size: 3rem;\"/>\n"
+"                                        <span class=\"badge bg-primary mt-3 d-inline-block\">Accounting</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<i class=\"fa fa-paper-plane me-2\"/>Request Consultation"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "<i class=\"fa fa-whatsapp me-2\"/>Chat on WhatsApp ("
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid ""
+"<select name=\"business_type\" class=\"form-select\">\n"
+"                                                    <option value=\"\">Select industry...</option>\n"
+"                                                    <option value=\"retail\">Retail / POS</option>\n"
+"                                                    <option value=\"wholesale\">Wholesale &amp; Distribution</option>\n"
+"                                                    <option value=\"manufacturing\">Manufacturing</option>\n"
+"                                                    <option value=\"services\">Services</option>\n"
+"                                                    <option value=\"hospitality\">Hospitality &amp; Restaurant</option>\n"
+"                                                    <option value=\"other\">Other / Startup</option>\n"
+"                                                </select>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"<select name=\"business_type\" class=\"form-select\">\n"
+"                                                    <option value=\"\">Select your industry...</option>\n"
+"                                                    <option value=\"retail\">Retail / Supermarket</option>\n"
+"                                                    <option value=\"wholesale\">Wholesale &amp; Distribution</option>\n"
+"                                                    <option value=\"manufacturing\">Manufacturing / Factory</option>\n"
+"                                                    <option value=\"services\">Services &amp; Consulting</option>\n"
+"                                                    <option value=\"hospitality\">Hospitality / Restaurant / Hotel</option>\n"
+"                                                    <option value=\"construction\">Construction &amp; Real Estate</option>\n"
+"                                                    <option value=\"education\">Education &amp; Training</option>\n"
+"                                                    <option value=\"healthcare\">Healthcare &amp; Pharmacy</option>\n"
+"                                                    <option value=\"logistics\">Logistics &amp; Transport</option>\n"
+"                                                    <option value=\"other\">Other / Startup</option>\n"
+"                                                </select>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"<select name=\"employee_count\" class=\"form-select\">\n"
+"                                                    <option value=\"\">Select organization size...</option>\n"
+"                                                    <option value=\"1-10\">1 - 10 Employees</option>\n"
+"                                                    <option value=\"11-50\">11 - 50 Employees</option>\n"
+"                                                    <option value=\"51-200\">51 - 200 Employees</option>\n"
+"                                                    <option value=\"200+\">200+ Employees</option>\n"
+"                                                </select>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid ""
+"<select name=\"employee_count\" class=\"form-select\">\n"
+"                                                    <option value=\"1-10\">1 - 10 Employees</option>\n"
+"                                                    <option value=\"11-50\">11 - 50 Employees</option>\n"
+"                                                    <option value=\"51-200\">51 - 200 Employees</option>\n"
+"                                                    <option value=\"200+\">200+ Employees</option>\n"
+"                                                </select>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "<span class=\"hero-badge\">Direct Communication</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "<span class=\"hero-badge\">Empowering Lao Business</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "<span class=\"hero-badge\">Full Spectrum ERP &amp; Integrations</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "<span class=\"hero-badge\">Knowledge Base &amp; Best Practices</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "<span class=\"phone-text fw-bold text-dark\">+8562052746767</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"<span class=\"pulse-dot\"/>\n"
+"                                    <span>#1 ERP Odoo 18 Partner for Lao SMEs</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"section-eyebrow\">Client Success</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "<span class=\"section-eyebrow\">Enterprise Core</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"section-eyebrow\">Enterprise Solutions</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"section-eyebrow\">Frequently Asked Questions</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"section-eyebrow\">Get Started</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "<span class=\"section-eyebrow\">Headquarters</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"section-eyebrow\">Modular Architecture</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "<span class=\"section-eyebrow\">National Tax &amp; API Connectivity</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"section-eyebrow\">Our Advantage</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "<span class=\"section-eyebrow\">Our Mission</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "<span class=\"section-eyebrow\">Principles</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"section-eyebrow\">Proven Methodology</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "<span class=\"section-eyebrow\">Retail &amp; Hospitality</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"section-eyebrow\">Target Sectors</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Complete Setup</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Custom Modules</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Fast &amp; Responsive</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Lao GAAP &amp; Multi-Currency</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Lao Tax Certified</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Multi-Warehouse</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Online Store</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Payment &amp; Logistics</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Retail &amp; F&amp;B</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "<span class=\"service-tag\">Sales Automation</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"<span class=\"text-white-50 small\">Official Lao E-Invoicing &amp; TaxRIS "
+"API Ready</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "<span class=\"text-white-50\">|</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "<span>+8562052746767</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "<span>About</span> <span class=\"text-gradient\">Nahan.app</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "<span>Ban Vansay, Saysettha, Vientiane Capital, Laos</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.language_switcher
+msgid "<span>EN</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"<span>ERP Odoo 18 for</span> <span class=\"text-gradient\">SMEs and "
+"Startups</span> <span>in Laos</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "<span>Get in Touch with</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"<span>Lao ERP &amp; Tech</span> <span class=\"text-"
+"gradient\">Insights</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"<span>Tailored Odoo 18 Solutions for</span> <span class=\"text-"
+"gradient\">Lao Enterprises</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.language_switcher
+msgid "<span>ລາວ</span>"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid ""
+"<strong>Live Sync:</strong> Changing these values updates the counters and "
+"animations on the Nahan.app homepage automatically."
+msgstr ""
+
+#. module: nahan_website
+#. odoo-javascript
+#: code:addons/nahan_website/static/src/js/main.js:0
+msgid ""
+"A network error occurred. Please call or WhatsApp us at +856 20 5274 6767."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"A structured 5-step roadmap ensuring zero disruption to your daily "
+"operations and high user adoption."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"A successful ERP project requires more than installing software—it requires "
+"aligning technology with human workflows. We guide your team from legacy "
+"systems to a unified Odoo platform."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "AA"
+msgstr ""
+
+#. module: nahan_website
+#: model:website.menu,name:nahan_website.menu_taxris_integration
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "API Integration"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
 #: code:addons/nahan_website/controllers/main.py:0
-msgid "ERP Odoo 18 Laos | SME ERP, POS, Website & TaxRIS Integration | Nahan"
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "About Nahan.app | Leading Odoo 18 ERP Specialists in Laos"
 msgstr ""
 
 #. module: nahan_website
-#: code:addons/nahan_website/controllers/main.py:0
-msgid "ERP Odoo 18 ລາວ | POS, Website, TaxRIS Integration ສຳລັບ SMEs | Nahan"
-msgstr ""
-
-#. module: nahan_website
-#: code:addons/nahan_website/controllers/main.py:0
-msgid "Nahan.app provides Odoo 18 ERP implementation, POS, Accounting, CRM, Inventory Management, Website Development, eCommerce and TaxRIS API Integration for SMEs and Startups in Laos."
-msgstr ""
-
-#. module: nahan_website
-#: code:addons/nahan_website/controllers/main.py:0
-msgid "Nahan.app ໃຫ້ບໍລິການ ERP Odoo 18 ສຳລັບ SME ແລະ Startup ໃນລາວ ພ້ອມ POS, CRM, Accounting, Website ແລະ TaxRIS API Integration."
+#: model:website.menu,name:nahan_website.menu_about
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "About Us"
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "ERP Odoo 18 for SMEs and Startups in Laos"
-msgstr ""
-
-#. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Modern business management solutions powered by Odoo 18."
-msgstr ""
-
-#. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Request Consultation"
-msgstr ""
-
-#. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Schedule Demo"
-msgstr ""
-
-#. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "ERP Implementation"
-msgstr ""
-
-#. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Odoo Customization"
-msgstr ""
-
-#. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "POS Solutions"
+msgid ""
+"Absolutely. Over 80% of Odoo users worldwide are small and medium-sized "
+"businesses. Because of its modular structure, an SME can start with just POS"
+" and Invoicing or CRM, and gradually add Inventory, Purchase, and "
+"Manufacturing as revenue grows without having to switch software."
 msgstr ""
 
 #. module: nahan_website
@@ -112,7 +532,703 @@ msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Accounting &amp; Finance"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Accounting &amp; Lao Tax"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__active
+msgid "Active"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "All Services"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "All rights reserved."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid ""
+"An ERP is only as good as the people using it. We prioritize patient, "
+"comprehensive Lao-language staff training."
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid ""
+"An error occurred while submitting your request. Please call or message us "
+"directly via WhatsApp."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Analysis"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Anuntavan Aneka"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "August 2026 • 8 min read"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"Avoid implementation pitfalls. Learn our proven 5-stage deployment "
+"methodology designed specifically for companies in Laos."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "BA"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "BOM, cost tracking &amp; work centers"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "BOM, work centers, quality control"
+msgstr ""
+
+#. module: nahan_website
+#: model:website.menu,name:nahan_website.menu_blog
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Blog"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid "Blog & Insights | Odoo 18 & Lao TaxRIS Guides | Nahan.app"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "Blog &amp; Insights | Odoo 18 &amp; Lao TaxRIS Guides | Nahan.app"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"Book a 30-minute free discovery session with our senior Lao ERP architects."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Bouasavanh Aneka"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "Bridge Global Tech with Lao Business Culture"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Built on cutting-edge Odoo 18, high-speed cloud infrastructure, and modern "
+"responsive design."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Bulk pricing, logistics &amp; fleet"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Business Hours"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_crm_lead__business_type
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Business Type"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "CA"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
 msgid "CRM"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "CRM Solutions"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Call Nahan.app Consultant"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Can Odoo integrate with TaxRIS?"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Chindasavanh Aneka"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Clean import of legacy products, customers, and opening balances."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Clear answers to common questions about ERP adoption, Lao tax compliance, "
+"and costs."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Close"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Co-Founder &amp; CEO, LaoTech Express"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Combining deep knowledge of Lao commercial practices with international "
+"software engineering standards."
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,help:nahan_website.field_crm_lead__interested_services
+msgid "Comma-separated list of services or modules requested."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Company Name"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Company Name *"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Company Registry No."
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_crm_lead__employee_count
+msgid "Company Size"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid ""
+"Comprehensive ERP implementation, POS retail systems, Lao TaxRIS API "
+"integration, accounting localization, and custom Odoo module development in "
+"Laos."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Comprehensive Odoo 18 Services Tailored for Laos"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__name
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "Configuration Name"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.actions.act_window,help:nahan_website.action_nahan_website_stats
+msgid ""
+"Configure the Projects Completed, Happy Clients, Odoo Modules, and Support "
+"Hours displayed on your website."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Connect Odoo with Lao QR payment (BCEL One, LAPNet), local banks, logistics "
+"(Anousith, Hal-Logistics), and custom systems."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "Connecting Odoo 18 to Lao TaxRIS E-Invoicing"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Construction"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__construction
+msgid "Construction & Real Estate"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Consultation"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Contact Information"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Contact Name *"
+msgstr ""
+
+#. module: nahan_website
+#: model:website.menu,name:nahan_website.menu_contact
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Contact Us"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Contact Us | Request Free Odoo 18 ERP Consultation | Nahan.app"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"Contact our team in Vientiane for a detailed scope of work and consultation."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Continuous technical maintenance, SLA guarantees, and ongoing advisory."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Costs depend on the number of modules, existing data volume to migrate, and "
+"customization needs. Nahan offers transparent package pricing for Lao SMEs "
+"starting from starter packages for retail/POS to comprehensive full-suite "
+"implementations. Contact us for a detailed, no-obligation quotation tailored"
+" to your exact scope."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "Counters Configuration"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Cross-border freight &amp; tracking"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Custom Odoo Modules"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Custom module development, personalized reports, tailored business logic, "
+"and custom approval workflows."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Data Migration"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "Dedicated Support SLA"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Dedicated on-site and remote Lao-speaking support, system maintenance, and "
+"staff training programs."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Deployment"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Detailed blueprint specification, data migration plan, and architecture "
+"design."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Direct Call &amp; WhatsApp"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Direct integration with the Lao Tax Department (TaxRIS) for electronic tax "
+"invoicing, VAT validation, and legal compliance."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Discover how Lao companies transformed their operations and financial "
+"control with Nahan.app."
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,help:nahan_website.field_nahan_website_stats__projects_completed
+msgid "Display count for completed ERP/POS implementations (e.g. 20+)"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,help:nahan_website.field_nahan_website_stats__happy_clients
+msgid "Display count for satisfied SME/startup clients in Laos (e.g. 15+)"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Drag &amp; drop builder, SEO optimized"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"ERP (Enterprise Resource Planning) is centralized business management "
+"software that unifies your sales, accounting, inventory, purchasing, POS, "
+"and HR into a single database. Instead of using disparate spreadsheets and "
+"disjointed tools, your entire company operates with real-time synchronized "
+"data."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "ERP Implementation"
+msgstr ""
+
+#. module: nahan_website
+#: model:website.menu,name:nahan_website.menu_erp_solutions
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ERP Solutions"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Education"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__education
+msgid "Education & Training"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Email *"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Email Inquiries"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Employee Count"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Employee records, contracts, leaves"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"End-to-end deployment of Odoo 18 configured specifically to your workflow, "
+"charts of accounts, and operations."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.language_switcher
+msgid "English"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.language_switcher
+msgid "English (US)"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "Enterprise Projects Delivered"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Every business is unique. Choose the exact applications you need today, and "
+"activate more as your business expands."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Everything You Need to Know About Odoo 18 in Laos"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-javascript
+#: code:addons/nahan_website/static/src/js/main.js:0
+msgid "Failed to submit request. Please contact us via phone or WhatsApp."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Fast, touchscreen-friendly Point of Sale for retail stores, supermarkets, "
+"restaurants, and cafes with offline support."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Fill out the form below to request a free consultation or quotation."
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,help:nahan_website.field_crm_lead__is_nahan_consultation
+msgid "Flagged if generated from Nahan.app website consultation form."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Founder &amp; CEO, LaoTech Express"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Free initial assessment of your workflow, pain points, and business goals."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"From rapid POS rollouts to full-scale ERP installations with Lao national tax compliance, \n"
+"                                we build systems that scale your operations seamlessly."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Full Name"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Full Suite ERP"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Fully Integrated Odoo 18 Modules"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid "General Odoo 18 Consultation"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Get in Touch"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid ""
+"Get in touch with Nahan.app in Vientiane, Laos for free consultation, Odoo "
+"18 demo, and quotation for your SME or Startup."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Guaranteed compliance with Lao Tax Department electronic tax invoice "
+"guidelines and automatic sync."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "HR"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "HR &amp; Lao Payroll"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Hands-on Lao-language training sessions for managers, accountants, and "
+"staff."
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__happy_clients
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Happy Clients"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid ""
+"Have questions about Odoo 18 or TaxRIS API integration? Our consultants in "
+"Vientiane are ready to assist."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Healthcare"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__healthcare
+msgid "Healthcare & Pharmacy"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"High-performance corporate websites integrated directly into Odoo 18 with "
+"bilingual Lao &amp; English support and SEO."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Home"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Hospitality"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__hospitality
+msgid "Hospitality / Restaurant / Hotel"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "How much does implementation cost?"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"How to automate daily exchange rate updates and maintain clean Lao GAAP "
+"multi-currency ledgers in Odoo 18."
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__id
+msgid "ID"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Industries We Serve in Laos"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Industry"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Instant Chat via WhatsApp"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "Integrity &amp; Data Security"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_crm_lead__interested_services
+msgid "Interested Services"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Interested Services (Select all that apply)"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "International ERP Standards"
 msgstr ""
 
 #. module: nahan_website
@@ -121,18 +1237,81 @@ msgid "Inventory"
 msgstr ""
 
 #. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Website"
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Inventory &amp; Barcode"
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "eCommerce"
+msgid "Inventory Management"
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "TaxRIS API"
+msgid "Is Odoo suitable for SMEs?"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "July 2026 • 5 min read"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Kanban boards, timesheets, milestones"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.language_switcher
+msgid "Lao (ພາສາລາວ)"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Lao TaxRIS &amp; API Integration"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "Lao TaxRIS Compliance"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Lao social security (SSO), salary rules"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Lao tax, multi-currency, audit trails"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Lead nurturing, pipeline stages"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model,name:nahan_website.model_crm_lead
+msgid "Lead/Opportunity"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid ""
+"Learn about Nahan.app, our mission to empower Lao SMEs and startups with "
+"international-grade Odoo 18 ERP systems, and our certified development team."
 msgstr ""
 
 #. module: nahan_website
@@ -142,17 +1321,62 @@ msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Odoo Specialists"
+msgid "Logistics"
 msgstr ""
 
 #. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "TaxRIS Integration"
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__logistics
+msgid "Logistics & Transportation"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "Long-Term Partnership"
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
 msgid "Long-Term Support"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.actions.act_window,help:nahan_website.action_nahan_website_stats
+msgid "Manage your live homepage statistics counters!"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Managing Director, Retail Lao Group"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Manufacturing"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Manufacturing (MRP)"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__manufacturing
+msgid "Manufacturing / Factory"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Message / Details"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Message / Project Requirements"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Modern POS &amp; Store Management"
 msgstr ""
 
 #. module: nahan_website
@@ -162,44 +1386,958 @@ msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Support Hours"
+msgid "Modern business management solutions powered by Odoo 18."
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Home"
+msgid ""
+"Modernize your operations, automate Lao tax compliance, and unlock real-time"
+" financial transparency."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Monday – Friday: 08:30 - 17:30 (ICT)"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "Multi-Currency Management: LAK, THB, USD &amp; CNY"
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Multi-currency accounting (LAK, THB, USD, CNY), Lao financial statements, "
+"automated bank reconciliation, and cash flow."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Multi-location, barcode, valuation"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Multi-store POS &amp; barcode sync"
+msgstr ""
+
+#. module: nahan_website
+#: model:crm.tag,name:nahan_website.crm_tag_nahan_consultation
+msgid "Nahan Consultation"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.ui.menu,name:nahan_website.menu_nahan_website_stats
+msgid "Nahan Statistics"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_crm_lead__is_nahan_consultation
+msgid "Nahan Website Consultation"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model,name:nahan_website.model_nahan_website_stats
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "Nahan Website Statistics"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_brand_logo_override
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Nahan.app"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_brand_logo_override
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Nahan.app - ERP Odoo 18 Solutions"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid ""
+"Nahan.app was founded to address a critical gap: while international "
+"enterprise ERP systems exist, few are tailored to the multi-currency "
+"realities, Lao tax regulations (TaxRIS), and local operating methods of Lao "
+"enterprises."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "Need Help Implementing Odoo 18 in Laos?"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "No commitment required. 100% confidential consultation."
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,help:nahan_website.field_nahan_website_stats__odoo_modules
+msgid "Number of core Odoo 18 business applications deployed (e.g. 10+)"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,help:nahan_website.field_crm_lead__employee_count
+msgid "Number of employees in the organization."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Odoo 18 ERP Dashboard Lao System"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "Odoo 18 ERP for Lao SMEs: 2026 Implementation Roadmap"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Odoo 18 Point of Sale"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Odoo 18 is the latest, most powerful version of the world's most versatile "
+"ERP suite. It features significant speed optimizations, enhanced multi-"
+"company accounting, an intuitive modern interface, built-in mobile "
+"capabilities, and unrivaled flexibility to customize for Lao business "
+"requirements at a fraction of the cost of legacy enterprise software."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Odoo Customization"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__odoo_modules
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Odoo Modules"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Odoo Specialists"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Office Address"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "On-site Local Presence"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Online catalog, checkout, delivery sync"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Operations Head, Mekong Distribution"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__other
+msgid "Other / Startup"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "Our Core Commitments"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid "Our Services | Odoo 18 ERP & TaxRIS Solutions in Laos | Nahan.app"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Our Services | Odoo 18 ERP &amp; TaxRIS Solutions in Laos | Nahan.app"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Our certified Lao developers have hands-on experience delivering complex "
+"Odoo 18 implementations."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid ""
+"Our certified team of Lao developers and ERP consultants crafts systems that"
+" your staff love to use every day—with interfaces and training available in "
+"both Lao and English."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Overview of solutions"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "POS"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "POS Retail"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "POS Solutions"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"POST /api/v1/einvoice/issue\n"
+"{\n"
+"  \"tin\": \"0100234567-000\",\n"
+"  \"invoice_no\": \"INV/2026/0042\",\n"
+"  \"currency\": \"LAK\",\n"
+"  \"tax_amount\": 350000.0,\n"
+"  \"status\": \"APPROVED_BY_TAXRIS\"\n"
+"}"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Payroll"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Pharmacy, batch lots &amp; appointments"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Phone / WhatsApp *"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-javascript
+#: code:addons/nahan_website/static/src/js/main.js:0
+msgid "Please enter your Contact Name or Company Name."
+msgstr ""
+
+#. module: nahan_website
+#. odoo-javascript
+#: code:addons/nahan_website/static/src/js/main.js:0
+msgid "Please provide a Phone Number or Email address so we can reach you."
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid "Please provide a phone number or email address so we can reach you."
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid "Please provide your contact name or company name."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"Practical guides, regulatory updates on Lao TaxRIS compliance, and "
+"strategies for digital transformation in Laos."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Pre-configured with standard Lao accounting accounts."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Project"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Project Management"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Project budget &amp; material controls"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__projects_completed
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Projects Completed"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Proven ERP workflows configured for the unique operational requirements of "
+"leading Lao industries."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Purchase"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Purchase &amp; Vendor"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Quotations, e-signatures, pricing rules"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "RFQs, vendor bills, 3-way matching"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "Read Full Guide &amp; Consult"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid ""
+"Read the latest guides and insights on Odoo 18, TaxRIS electronic tax "
+"invoice integration, POS systems, and SME business management in Laos."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Ready to Discuss Your Project?"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Real-time multi-warehouse tracking, barcode scanning, lot &amp; serial "
+"control, automatic reordering, and valuation."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Request API &amp; TaxRIS Demo"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Request Free Consultation"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-javascript
+#: code:addons/nahan_website/static/src/js/main.js:0
+msgid "Request Received!"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Restaurants, hotels &amp; kitchen display"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Retail"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__retail
+msgid "Retail / Supermarket"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Retail Counters • Table Management • Kitchen Printing"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Retail counter, restaurant tables, QR"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "SV"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Sales"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "Sales &amp; CRM"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Sales • Inventory • Accounting • Purchasing • HR"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Seamless online storefront connected to inventory, orders, customer "
+"accounts, and Lao local delivery partners."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Search"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Send Us a Message"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid "September 2026 • 6 min read"
+msgstr ""
+
+#. module: nahan_website
+#: model:website.menu,name:nahan_website.menu_services
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
 msgid "Services"
 msgstr ""
 
 #. module: nahan_website
-#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Odoo 18"
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__services
+msgid "Services & Consulting"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "Settings"
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "ERP Solutions"
+msgid "Soulivanh Vorlasane"
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "About Us"
+msgid ""
+"Speak with a certified Odoo 18 specialist in Laos. We analyze your "
+"requirements and provide a free quotation."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Standardized Chart of Accounts"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.blog_page
+msgid ""
+"Step-by-step technical guide explaining how Lao businesses can integrate POS"
+" &amp; Accounting with the Ministry of Finance TaxRIS system."
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Blog"
+msgid "Student enrollment &amp; tuition billing"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-javascript
+#: code:addons/nahan_website/static/src/js/main.js:0
+msgid "Submit Another Request"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Submit Consultation Request"
+msgstr ""
+
+#. module: nahan_website
+#. odoo-javascript
+#: code:addons/nahan_website/static/src/js/main.js:0
+msgid "Submitting..."
 msgstr ""
 
 #. module: nahan_website
 #: model_terms:ir.ui.view,arch_db:nahan_website.homepage
-msgid "Contact Us"
+msgid "Support"
 msgstr ""
 
 #. module: nahan_website
-msgid "API Integration"
+#: model:ir.model.fields,field_description:nahan_website.field_nahan_website_stats__support_hours
+msgid "Support Availability"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Support Hours"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,help:nahan_website.field_nahan_website_stats__support_hours
+msgid "Support availability guarantee for Lao clients (e.g. 24/7 or 99.9%)"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"System configuration, TaxRIS API connection, testing, and cloud launch."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Tax ID / TIN"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "TaxRIS &amp; 3rd-party APIs"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "TaxRIS API Certified"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "TaxRIS API Integration"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "TaxRIS API Lao Integration"
+msgstr ""
+
+#. module: nahan_website
+#: model:crm.tag,name:nahan_website.crm_tag_taxris_inquiry
+msgid "TaxRIS Inquiry"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "TaxRIS Integration"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "TaxRIS, ທະນາຄານ ແລະ ລະບົບອື່ນໆ"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Team Size"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Tell us about your current challenges, modules needed, or target timeline..."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Tell us how we can help your business..."
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid ""
+"Thank you for your consultation request! Our Odoo 18 specialist will contact"
+" you within 24 hours."
+msgstr ""
+
+#. module: nahan_website
+#. odoo-javascript
+#: code:addons/nahan_website/static/src/js/main.js:0
+msgid "Thank you! We will get back to you shortly."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"The Lao Tax Department (Ministry of Finance) requires companies to issue electronic tax invoices connected to the TaxRIS system.\n"
+"                                    Our battle-tested Odoo 18 connector guarantees your business stays 100% legally compliant."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Third-Party API Integration"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Toggle Services submenu"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Toggle navigation"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Track leads, automate customer follow-ups, optimize sales pipelines, and "
+"boost deal closure rates across your team."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Training"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Transform Your Business with Odoo 18"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"Transforming manual operations into synchronized digital workflows. We "
+"provide end-to-end consulting, customization, and Lao national tax "
+"integration."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Trusted by Business Leaders in Laos"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "Turnkey ERP implementation"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid "Turnkey Odoo 18 ERP Implementation"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields,help:nahan_website.field_crm_lead__business_type
+msgid "Type of industry or business sector."
+msgstr ""
+
+#. module: nahan_website
+#. odoo-python
+#: code:addons/nahan_website/controllers/main.py:0
+msgid "Unable to submit request: "
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "User Adoption First"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid "Vientiane"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Vientiane Office"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid ""
+"We are passionate technologists based in Vientiane, dedicated to helping Lao"
+" SMEs and startups build world-class operational foundations using Odoo 18."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"We build on clean, modular, upgrade-safe architecture following official "
+"Odoo best practices."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid ""
+"We don't vanish after deployment. We remain your ongoing technology partner "
+"as your business scales."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"We understand Lao tax laws, multi-currency commerce, and the day-to-day "
+"realities of doing business in Laos."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Website"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Website Development"
+msgstr ""
+
+#. module: nahan_website
+#: model:crm.tag,name:nahan_website.crm_tag_website_lead
+msgid "Website Lead"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.actions.act_window,name:nahan_website.action_nahan_website_stats
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_tree
+msgid "Website Statistics"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "What is ERP?"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "WhatsApp"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.services_page
+msgid ""
+"Whether you run a single boutique or a multi-branch supermarket chain in "
+"Laos, our Odoo 18 POS setup provides lightning-fast checkout, barcode "
+"scanning, and multi-till control."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Wholesale"
+msgstr ""
+
+#. module: nahan_website
+#: model:ir.model.fields.selection,name:nahan_website.selection__crm_lead__business_type__wholesale
+msgid "Wholesale & Distribution"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Why Choose Nahan as Your Odoo 18 Partner"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Why Odoo 18?"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Work Email *"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid ""
+"Yes! Nahan.app has developed a specialized TaxRIS API connector for Odoo 18."
+" Whenever an invoice or POS receipt is validated in Odoo, it can "
+"automatically transmit required invoice metadata to the Lao Tax Department's"
+" TaxRIS system, retrieve official QR codes and verification numbers, and "
+"print fully legal tax receipts."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "Your ERP Implementation Journey"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "Your Name *"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.about_page
+msgid ""
+"Your financial and operational data is protected with strict enterprise "
+"security protocols and isolated cloud hosting."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "e.g. +856 20 5274 6767"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "e.g. 10+"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "e.g. 15+"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "e.g. 20+"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "e.g. 24/7"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "e.g. Lao Logistics Co., Ltd"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.view_nahan_website_stats_form
+msgid "e.g. Nahan.app Live Statistics"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "e.g. Somchai Phomvihane"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "e.g. contact@yourcompany.la"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "eCommerce"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "eCommerce &amp; Website"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.homepage
+msgid "eCommerce Solutions"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "eCommerce Systems"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+msgid "email@company.la"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid ""
+"is the premier ERP Odoo consulting firm in Laos. We empower SMEs and "
+"startups with high-performance Odoo 18 implementations, POS retail systems, "
+"and TaxRIS API integration."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.contact_page
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "vorlasanedev@gmail.com"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ກ່ຽວກັບພວກເຮົາ"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ຕິດຕັ້ງ ແລະ ພັດທະນາ ERP"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ຕິດຕໍ່ພວກເຮົາ"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ບົດຄວາມ"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ບໍລິການ"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ບໍລິການທັງໝົດ"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ພາບລວມການບໍລິການ"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.language_switcher
+msgid "ພາສາລາວ"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ລະບົບເຊື່ອມຕໍ່ API"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_footer
+msgid "ສະຫງວນລິຂະສິດທັງໝົດ."
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ໂຊລູຊັນ ERP"
+msgstr ""
+
+#. module: nahan_website
+#: model_terms:ir.ui.view,arch_db:nahan_website.nahan_saas_header
+msgid "ໜ້າຫຼັກ"
 msgstr ""

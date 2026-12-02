@@ -1,5 +1,7 @@
 /** @odoo-module **/
 
+import { _t } from "@web/core/l10n/translation";
+
 // Part of Nahan.app. See LICENSE file for full copyright and licensing details.
 
 /**
@@ -96,19 +98,20 @@ function initConsultationForm() {
 
         // Basic client-side validation
         if (!contactName && !companyName) {
-            showAlert(responseBox, 'danger', 'Please enter your Contact Name or Company Name.');
+            showAlert(responseBox, 'danger', _t('Please enter your Contact Name or Company Name.'));
             return;
         }
 
         if (!phone && !email) {
-            showAlert(responseBox, 'danger', 'Please provide a Phone Number or Email address so we can reach you.');
+            showAlert(responseBox, 'danger', _t('Please provide a Phone Number or Email address so we can reach you.'));
             return;
         }
 
         // Set loading state
         const originalBtnText = submitBtn.innerHTML;
         submitBtn.disabled = true;
-        submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span> Submitting...';
+        const submittingText = _t("Submitting...");
+        submitBtn.innerHTML = `<span class="spinner-border spinner-border-sm me-2" role="status"></span> ${submittingText}`;
         clearAlert(responseBox);
 
         const payload = {
@@ -138,28 +141,30 @@ function initConsultationForm() {
             if (resData && resData.success) {
                 // Success state: hide form and show celebratory card
                 form.style.display = 'none';
-                const successMsg = resData.message || 'Thank you! We will get back to you shortly.';
+                const successMsg = resData.message || _t('Thank you! We will get back to you shortly.');
+                const receivedTitle = _t("Request Received!");
+                const submitAnotherText = _t("Submit Another Request");
                 showAlert(
                     responseBox,
                     'success',
                     `<div class="text-center py-4">
                         <div class="mb-3" style="font-size: 3rem;">🎉</div>
-                        <h4 class="fw-bold text-success mb-2">Request Received!</h4>
+                        <h4 class="fw-bold text-success mb-2">${receivedTitle}</h4>
                         <p class="text-muted mb-4">${successMsg}</p>
                         <button type="button" class="btn btn-outline-secondary btn-sm" onclick="location.reload()">
-                            Submit Another Request
+                            ${submitAnotherText}
                         </button>
                     </div>`
                 );
             } else {
-                const errorMsg = resData?.message || resData?.error || 'Failed to submit request. Please contact us via phone or WhatsApp.';
+                const errorMsg = resData?.message || resData?.error || _t('Failed to submit request. Please contact us via phone or WhatsApp.');
                 showAlert(responseBox, 'danger', errorMsg);
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalBtnText;
             }
         } catch (err) {
             console.error('Nahan Form submission error:', err);
-            showAlert(responseBox, 'danger', 'A network error occurred. Please call or WhatsApp us at +856 20 5274 6767.');
+            showAlert(responseBox, 'danger', _t('A network error occurred. Please call or WhatsApp us at +856 20 5274 6767.'));
             submitBtn.disabled = false;
             submitBtn.innerHTML = originalBtnText;
         }
